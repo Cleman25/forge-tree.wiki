@@ -34,14 +34,14 @@ Tree Forge is a modular, high-performance system for generating and managing str
 ---
 
 ## Architecture
-
+```
 tree-forge/
 ├── src/ # Core source code
 ├── tests/ # Unit and integration tests
 ├── package.json # Project metadata and scripts
 ├── .github/workflows/ # CI/CD workflows
 └── docs/ # Additional documentation
-
+```
 
 **Key Technologies:**
 - **Node.js** (v20+)
@@ -146,8 +146,8 @@ export NODE_AUTH_TOKEN=<npm_token>
 2. Create a feature branch from `staging`
 3. Make your changes
 4. Submit a PUll Request with a clear description
-We follow [https://www.conventionalcommits.org/en/v1.0.0/](Conventional Commits) for commit messages.
+We follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages.
 
 ## License
-This project is licensed under the **MIT License**.
-See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**.  
+See the [LICENSE](https://github.com/Cleman25/tree-forge/blob/main/LICENSE.md) file for details.
