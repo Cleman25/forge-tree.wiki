@@ -150,4 +150,4 @@ We follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ## License
 This project is licensed under the **MIT License**.  
-See the [LICENSE](https://github.com/Cleman25/tree-forge/blob/main/LICENSE.md) file for details.
+See the [LICENSE](https://github.com/Cleman25/tree-forge/blob/main/LICENSE) file for details.
